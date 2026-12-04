@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">App Blocker</string>
+    <string name="accessibility_description">Checks whether the foreground app is in your locally saved block list and redirects it when blocking is active.</string>
+</resources>
